@@ -1,0 +1,3 @@
+[submodule "extern/smogon-vgc-mcp"]
+	path = extern/smogon-vgc-mcp
+	url = https://github.com/dtsong/smogon-vgc-mcp.git

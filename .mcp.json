@@ -1,0 +1,35 @@
+{
+  "mcpServers": {
+    "pokemon-mcp-server": {
+      "command": "npx",
+      "args": ["pokeapi-mcp-server@1.4.0"]
+    },
+
+    "smogon-vgc": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "/path/to/smogon-vgc-mcp",
+        "smogon-vgc-mcp"
+      ]
+    },
+
+    "firecrawl": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "firecrawl-mcp"],
+      "env": { "FIRECRAWL_API_KEY": "${FIRECRAWL_API_KEY}" }
+    },
+
+    "postgres": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-postgres",
+        "postgresql://localhost:5432/pokedb"
+      ]
+    }
+  }
+}
